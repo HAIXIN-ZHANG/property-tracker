@@ -2,33 +2,13 @@
 
 [![CI](https://github.com/HAIXIN-ZHANG/property-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/HAIXIN-ZHANG/property-tracker/actions/workflows/ci.yml)
 
-AreaScope is shifting from a broad Perth/WA property research prototype to a
-private decision workspace for one buyer: save a shortlist, compare quotes and
-known costs, and record what to check next.
-
-The repo and package name remain `property-tracker`.
+AreaScope is a read-only prototype for exploring Perth and WA suburbs. You can run the bilingual interface locally and browse sample areas and opportunities.
 
 ## Project Status
 
-**Paused at the read-only prototype. Personal V1 is planned, not implemented.**
-The existing app can still be run locally as a demo. It does not save real
-shortlists, run cost comparisons, or fetch live listings.
+Development of the web app is paused. I now use [SkillDock · Property Search](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/main/skills/skilldock-property-search/SKILL.md) for on-demand housing research. Its companion [local research tool](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/tree/main/perth-property-intelligence) keeps dated observations and compares user-supplied cost scenarios.
 
-When work resumes, start with [Personal V1](docs/PERSONAL_V1_PLAN.md) and the
-[active TODO](docs/TODO.md). The first step is a locally saved shortlist, not a
-data integration.
-
-## Latest Product Decision
-
-**2026-11-21:** Focus on a local, single-user workflow. Keep the original
-prototype as a reference; do not resume the platform roadmap as a prerequisite.
-
-- Save and revisit candidates from original links, with suburb filters, notes,
-  and a next action.
-- Compare an established home, land plus build, or a house-and-land package
-  without presenting unknown costs as zero.
-- Keep data in one browser profile with a JSON backup and restore. Use the
-  existing property search Skill on demand outside the app, with manual handoff.
+The [Personal V1 proposal](docs/PERSONAL_V1_PLAN.md) and [checklist](docs/TODO.md) record ideas for a private shortlist, quote comparison and browser backup if development resumes. The current web demo uses sample data.
 
 ## Current Capabilities
 
