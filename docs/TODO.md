@@ -1,16 +1,21 @@
 # TODO
 
-Last updated: 2026-11-21
+Last updated: 2026-12-03
 
 ## Current Focus
 
-Paused at the read-only prototype. When work resumes, follow the
-[Personal V1 Plan](PERSONAL_V1_PLAN.md). Stage 2.5 and the old roadmap are not
-prerequisites.
+Test a standalone assistant for self-directed Perth buyers. Keep the web prototype paused. Validate the workflow manually before choosing a plugin host or writing an adapter.
 
-## Personal V1 Checklist
+- [ ] Pick two sample listings. Record the source URL, observation date, buyer criteria and supplied facts. Include one missing price and one unverified claim.
+- [ ] Produce a side-by-side shortlist with evidence, unknown costs, inspection questions and one next action per property. Never turn an unknown into zero or infer a market valuation.
+- [ ] Draft one agent enquiry from the unanswered questions. Leave sending to the buyer.
+- [ ] Reopen the shortlist with one changed detail. Preserve the earlier observation and show what changed.
 
-Start with the first unchecked item. Each step should be useful on its own.
+**Pass condition:** a buyer can explain which property to inspect next and why, trace each claim and resume without re-entering both listings. If a plain chat works just as well, stop here. Otherwise package the smallest reusable workflow independently and test optional SkillDock integration against the same examples. Keep real buyer data outside Git.
+
+## Parked Personal V1 web checklist
+
+Revisit the [web plan](PERSONAL_V1_PLAN.md) only if the trial exposes a need for a dedicated interface.
 
 - [ ] Make the shortlist the home screen. Add, edit, and remove candidates with a source link, suburb, type, status, and next action. Persist the records locally and support filtering by suburb and status.
 - [ ] Add candidate detail for manual notes, quoted inclusions and exclusions, evidence links, last checked date, and open questions.
