@@ -8,7 +8,13 @@ AreaScope is a read-only prototype for exploring Perth and WA suburbs. You can r
 
 Development of the web app is paused. I now use [SkillDock · Property Search](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/main/skills/skilldock-property-search/SKILL.md) for on-demand housing research. Its companion [local research tool](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/tree/main/perth-property-intelligence) keeps dated observations and compares user-supplied cost scenarios.
 
-The [Personal V1 proposal](docs/PERSONAL_V1_PLAN.md) and [checklist](docs/TODO.md) record ideas for a private shortlist, quote comparison and browser backup if development resumes. The current web demo uses sample data.
+### Next experiment · 2026-12-03
+
+Build for buyers who browse listings themselves. The proposed **standalone buyer plugin** should work without SkillDock. SkillDock can later expose the same workflow through an optional adapter. The current web app remains a sample-data demo.
+
+Start with two listings the buyer has chosen. Accept pasted details, screenshots or notes alongside a source link. Keep dated evidence, separate unknowns from confirmed facts, compare the shortlist and draft questions for the selling agent. The buyer decides what to send. No paid feed, continuous scraping or automatic outreach is required.
+
+[Resume with the two-listing trial](docs/TODO.md#current-focus). The earlier [Personal V1 web plan](docs/PERSONAL_V1_PLAN.md) is parked.
 
 ## Current Capabilities
 
